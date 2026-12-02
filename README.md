@@ -29,9 +29,9 @@ Create the key under Developer API keys in AEO Spotlight.
 
 ## Tools
 
-There are 26 tools.
+There are 27 tools.
 
-**17 read** your monitoring data:
+**18 read** your monitoring data:
 - tracked questions
 - AI answers
 - cited sources
@@ -39,8 +39,10 @@ There are 26 tools.
 - visibility gaps
 - content opportunities
 - drafts
+- suggested questions
 - jobs
 - credits
+- a comparison of one of your pages with the pages AI cites
 
 **9 take actions:**
 - run a tracked question
@@ -52,7 +54,7 @@ There are 26 tools.
 
 There is no publish tool. Proposing creates an approval request that a person approves inside AEO Spotlight.
 
-Actions that run AI engines or write drafts use your account credits, and they count against the connection's daily credit limit. To disconnect, revoke the "Claude connector" key under Developer API keys.
+Actions that run AI engines or write drafts use your account credits, and they count against the connection's daily credit limit. To disconnect, revoke its "AI connector" key (older ones: "Claude connector") under Developer API keys.
 
 ## Example prompts
 
@@ -63,3 +65,7 @@ Actions that run AI engines or write drafts use your account credits, and they c
 ## Support
 
 support@aeospotlight.com
+
+## License
+
+MIT. The server itself is hosted by AEO Spotlight; this repository holds documentation only.
